@@ -48,19 +48,19 @@ export const Logo = styled.img`
   margin-bottom: 0;
 
   @media (max-width: 1400px) {
-    width: 220px;
+    width: 250px;
   }
 
   @media (max-width: 1024px) {
-    width: 200px;
+    width: 400px;
   }
 
   @media (max-width: 768px) {
-    width: 160px;
+    width: 400px;
   }
 
   @media (max-width: 480px) {
-    width: 120px;
+    width: 400px;
   }
 `;
 
@@ -75,15 +75,15 @@ export const Title = styled.h1`
   }
 
   @media (max-width: 1024px) {
-    font-size: 34px;
+    font-size: 40px;
   }
 
   @media (max-width: 768px) {
-    font-size: 28px;
+    font-size: 40px;
   }
 
   @media (max-width: 480px) {
-    font-size: 22px;
+    font-size: 30px;
   }
 `;
 
@@ -94,7 +94,7 @@ export const Subtitle = styled.h2`
   cursor: pointer;
   letter-spacing: 1px;
   @media (max-width: 480px) {
-    font-size: 13px;
+    font-size: 18px;
     margin-bottom: 20px;
   }
 `;
@@ -153,11 +153,11 @@ export const Button = styled.button`
 
   @media (max-width: 768px) {
     padding: 10px 22px;
-    font-size: 14px;
+    font-size: 18px;
   }
 
   @media (max-width: 480px) {
     padding: 8px 16px;
-    font-size: 13px;
+    font-size: 18px;
   }
 `;

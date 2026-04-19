@@ -1,7 +1,7 @@
 import styled from "styled-components";
 
 export const Section = styled.section`
-  padding: 80px 20px;
+  padding: 40px 20px;
   background: #ffffff;
 
   @media (max-width: 768px) {
@@ -69,7 +69,7 @@ export const Cards = styled.div`
   gap: 20px;
   margin-bottom: 40px;
 
-  @media (min-width: 900px) {
+  @media (max-width: 900px) {
     flex-direction: column;
     align-items: stretch;
     gap: 16px;
