@@ -61,25 +61,27 @@ export const Description = styled.p`
   }
 `;
 
+
 export const Cards = styled.div`
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
   margin-bottom: 40px;
 
-  @media (max-width: 1024px) {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  @media (max-width: 600px) {
-    grid-template-columns: 1fr;
+  @media (min-width: 900px) {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    margin-bottom: 28px;
+    padding: 0 8px;
   }
 `;
 
 export const Card = styled.div`
   background: #f5f9fc;
-  padding: 20px;
-  border-radius: 12px;
+  padding: 24px;
+  border-radius: 14px;
   color: #064473;
   font-size: 15px;
   text-align: center;
@@ -91,15 +93,11 @@ export const Card = styled.div`
     background: #3f779d;
     color: white;
   }
-
-  @media (max-width: 768px) {
-    font-size: 14px;
-    padding: 18px;
-  }
-
-  @media (max-width: 480px) {
-    font-size: 14px;
-    padding: 16px;
+  @media (max-width: 600px) {
+    width: 100%;
+    max-width: none;
+    padding: 18px 16px;
+    box-sizing: border-box;
   }
 `;
 

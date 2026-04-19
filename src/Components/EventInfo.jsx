@@ -1,5 +1,6 @@
-import React from 'react';
-import { Section, Container, Title, Description, Cards, Card, Audience
+import React from "react";
+import {
+  Section, Container, Title, Description, Cards, Card, Audience,
 } from "../Styles/EventInfo";
 
 const EventInfo = () => {
