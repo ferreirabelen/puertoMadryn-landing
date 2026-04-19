@@ -35,12 +35,12 @@ export const Title = styled.h2`
     border-radius: 2px;
   }
 
-  @media (max-width: 768px) {
-    font-size: 26px;
+  @media (max-width: 1024px) {
+    font-size: 40px;
   }
 
   @media (max-width: 480px) {
-    font-size: 22px;
+    font-size: 30px;
   }
 `;
 
@@ -51,13 +51,12 @@ export const Description = styled.p`
   margin: 0 auto 40px;
   line-height: 1.5;
 
-  @media (max-width: 768px) {
-    font-size: 15px;
-    padding: 0 10px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
   }
 
   @media (max-width: 480px) {
-    font-size: 14px;
+    font-size: 18px;
   }
 `;
 
@@ -69,8 +68,8 @@ export const Cards = styled.div`
   gap: 20px;
   margin-bottom: 40px;
 
-  @media (max-width: 900px) {
-    flex-direction: column;
+  @media (max-width: 1024px) {
+     flex-direction: column;
     align-items: stretch;
     gap: 16px;
     margin-bottom: 28px;
@@ -83,7 +82,7 @@ export const Card = styled.div`
   padding: 24px;
   border-radius: 14px;
   color: #064473;
-  font-size: 15px;
+  font-size: 16px;
   text-align: center;
 
   transition: all 0.25s ease;
@@ -98,6 +97,10 @@ export const Card = styled.div`
     max-width: none;
     padding: 18px 16px;
     box-sizing: border-box;
+  }
+
+  @media (max-width: 1024px) {
+    font-size: 20px;
   }
 `;
 

@@ -31,6 +31,10 @@ export const Title = styled.h2`
     margin-top: 8px;
     border-radius: 2px;
   }
+    
+  @media (max-width: 1024px) {
+    font-size: 40px;
+  }
 `;
 
 export const LogosRow = styled.div`

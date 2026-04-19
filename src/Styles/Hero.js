@@ -61,7 +61,7 @@ export const Title = styled.h1`
   color: #064473;
 
   @media (max-width: 1024px) {
-    font-size: 40px;
+    font-size: 60px;
   }
 
   @media (max-width: 480px) {
