@@ -27,6 +27,12 @@ export const Title = styled.h2`
     margin-top: 6px;
     border-radius: 2px;
   }
+  @media (max-width: 1366px) {
+    font-size: 28px;
+  }
+  @media (max-width: 500px) {
+    font-size: 24px;
+  }
 `;
 
 export const Description = styled.p`
@@ -34,6 +40,14 @@ export const Description = styled.p`
   color: #6b6b6b;
   max-width: 680px;
   margin: 0 auto 36px;
+  @media (max-width: 1366px) {
+    font-size: 15px;
+    max-width: 620px;
+  }
+  @media (max-width: 500px) {
+    font-size: 14px;
+    max-width: 320px;
+  }
 `;
 
 export const Cards = styled.div`
@@ -57,7 +71,7 @@ export const Card = styled.div`
   padding: 18px;
   border-radius: 10px;
   color: #064473;
-  text-transform: uppercase;
+  font-size: 14px;
 
   transition: all 0.22s ease;
 
@@ -66,6 +80,13 @@ export const Card = styled.div`
     background: #3F779D;
     color: white;
   }
+  @media (max-width: 1400px) {
+    font-size: 14px;
+    padding: 14px;
+  }
+  @media (max-width: 900px) {
+    font-size: 13px;
+  }
 `;
 
 export const Audience = styled.p`
@@ -73,4 +94,7 @@ export const Audience = styled.p`
   color: #6b6b6b;
   max-width: 760px;
   margin: 0 auto;
+  @media (max-width: 1366px) {
+    font-size: 13px;
+  }
 `;

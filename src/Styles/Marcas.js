@@ -47,17 +47,15 @@ export const LogoImg = styled.img`
   max-height: 60px;
   object-fit: contain;
   filter: none;
+  will-change: transform, filter;
+  transition: transform 260ms cubic-bezier(.2,.8,.2,1), filter 260ms cubic-bezier(.2,.8,.2,1);
 
-  will-change: transform, opacity;
-  /* subtle modern micro-animation: gentle float + tiny scale for elegance */
-  animation: floatScale 3.6s ease-in-out infinite;
-
-  @keyframes floatScale {
-    0% { transform: translateY(0) scale(1); }
-    25% { transform: translateY(-6px) scale(1.03); }
-    50% { transform: translateY(0) scale(1); }
-    75% { transform: translateY(4px) scale(0.995); }
-    100% { transform: translateY(0) scale(1); }
+  /* Hover: only the hovered logo animates (others remain static) */
+  &:hover,
+  &:focus-visible {
+    transform: translateY(-6px) scale(1.08);
+    filter: drop-shadow(0 8px 22px rgba(0,0,0,0.22));
+    cursor: pointer;
   }
 
   @media (max-width: 700px) {

@@ -129,7 +129,7 @@ export const BottomBar = styled.div`
 `;
 
 export const IMG = styled.img`
-  width: 64px;
+  width: 120px;
 `;
 
 export const Rights = styled.p`

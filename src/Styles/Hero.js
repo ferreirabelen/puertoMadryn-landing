@@ -1,8 +1,8 @@
 import styled from "styled-components";
-import bg from "../img/bg.avif";
+import bg from "../img/ballena.avif";
 
 export const Container = styled.section`
-  min-height: 100vh;
+  min-height: 90vh;
   height: auto;
   background: linear-gradient(
       rgba(237, 243, 247, 0.85),
@@ -44,7 +44,7 @@ export const Content = styled.div`
 `;
 
 export const Logo = styled.img`
-  width: 260px;
+  width: 300px;
   margin-bottom: 0;
 
   @media (max-width: 1400px) {

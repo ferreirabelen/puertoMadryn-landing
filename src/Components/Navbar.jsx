@@ -6,6 +6,13 @@ import favicon from "../img/favicon.png";
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
+  const scrollWithOffset = (el) => {
+    const yCoordinate = el.getBoundingClientRect().top + window.pageYOffset;
+    const header = document.querySelector('header');
+    const yOffset = header ? -header.offsetHeight - 8 : -80; // small extra gap
+    window.scrollTo({ top: yCoordinate + yOffset, behavior: 'smooth' });
+  };
+
   return (
     <Header>
       <Logo>
@@ -20,25 +27,25 @@ function Navbar() {
       <Menu open={menuOpen}>
         <ul>
           <LI>
-            <HashLink smooth to="#hero" onClick={() => setMenuOpen(false)}>
+            <HashLink to="#hero" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
               INICIO
             </HashLink>
           </LI>
 
           <LI>
-            <HashLink smooth to="#evento" onClick={() => setMenuOpen(false)}>
+            <HashLink to="#evento" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
               EVENTO
             </HashLink>
           </LI>
 
           <LI>
-            <HashLink smooth to="#entradas" onClick={() => setMenuOpen(false)}>
+            <HashLink to="#entradas" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
               ENTRADAS
             </HashLink>
           </LI>
 
           <LI>
-            <HashLink smooth to="#footer" onClick={() => setMenuOpen(false)}>
+            <HashLink to="#footer" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
               CONTACTO
             </HashLink>
           </LI>
