@@ -49,13 +49,12 @@ export const Cards = styled.div`
   gap: 16px;
   margin-bottom: 16px;
 
-  @media (max-width: 900px) {
-    grid-template-columns: repeat(2, 1fr);
+  @media (max-width: 1024px) {
+      display:flex;
+      flex-direction: column;
+      gap:20px;
   }
 
-  @media (max-width: 600px) {
-    grid-template-columns: 1fr;
-  }
 `;
 
 export const Card = styled.div`
@@ -66,10 +65,17 @@ export const Card = styled.div`
   box-shadow: 0 10px 28px rgba(24, 75, 135, 0.06);
   border: 1px solid rgba(63, 119, 157, 0.10);
 
+  @media (max-width: 1024px) {
+      padding: 22px;
+    }
+
   h3 {
     color: #064473;
     margin-bottom: 8px;
     font-size: 18px;
+    @media (max-width: 1024px) {
+      font-size:30px;
+    }
   }
 
   p {
@@ -77,10 +83,18 @@ export const Card = styled.div`
     margin-bottom: 16px;
     line-height: 1.6;
     font-size: 14px;
+    @media (max-width: 1024px) {
+      font-size:20px;
+    }
   }
 
   button {
     width: 100%;
+    @media (max-width: 1024px) {
+      width: 40%;
+      margin-bottom:10px;
+      font-size:18px;
+    }
   }
 `;
 
@@ -105,6 +119,8 @@ export const Button = styled.button`
   &:active {
     transform: scale(0.97);
   }
+
+  
 `;
 
 export const Form = styled.form`

@@ -1,22 +1,7 @@
 import { useState } from "react";
 import {
-  Section,
-  Container,
-  Title,
-  Subtitle,
-  Content,
-  Cards,
-  Card,
-  Button,
-  Form,
-  FormHeader,
-  FormGrid,
-  FormGroup,
-  Input,
-  Select,
-  Label,
-  SubmitWrapper
-} from "../Styles/Tickets";
+  Section, Container, Title, Subtitle, Content, Cards, Card, Button, Form, FormHeader, FormGrid, FormGroup,
+  Input, Select, Label, SubmitWrapper } from "../Styles/Tickets";
 
 const Tickets = () => {
   const [condicion, setCondicion] = useState("");

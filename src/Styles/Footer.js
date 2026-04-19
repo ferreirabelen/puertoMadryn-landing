@@ -1,31 +1,13 @@
-
 import styled from "styled-components";
 
 export const FooterWrapper = styled.footer`
   background: #064473;
   color: #e6f2ff;
-  padding: 40px 16px 28px;
+  padding: 30px 16px;
 
   a {
     color: inherit;
     text-decoration: none;
-    position: relative;
-    transition: color 0.25s ease;
-  }
-
-  a::after {
-    content: "";
-    position: absolute;
-    width: 0%;
-    height: 2px;
-    left: 0;
-    bottom: -4px;
-    background: rgba(230,242,255,0.95);
-    transition: width 0.28s ease;
-  }
-
-  a:hover::after {
-    width: 100%;
   }
 `;
 
@@ -34,118 +16,103 @@ export const TopSection = styled.div`
   flex-direction: column;
   align-items: center;
   text-align: center;
-
-  gap: 20px;
-  padding-bottom: 20px;
-  margin-bottom: 12px;
+  gap: 18px;
 
   border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  padding-bottom: 18px;
+  margin-bottom: 14px;
 `;
 
 export const TitleSection = styled.div`
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 600;
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
+
+  @media (max-width: 1024px) {
+      font-size:28px;
+  }
 `;
 
 export const InfoRow = styled.div`
   display: flex;
-  flex-direction: column;
-  gap: 16px;
+  gap: 12px;
   align-items: center;
 
-  /* Tablet */
-  @media (min-width: 600px) {
-    flex-direction: row;
+  @media (max-width: 1024px) {
+    flex-direction: column;
     justify-content: center;
-    gap: 40px;
   }
 `;
 
 export const ContactItem = styled.div`
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-
   a {
-    font-size: 15px;
-    font-weight: 600;
-    color: white;
-    transition: transform 0.25s ease, color 0.25s ease;
+    font-size: 16px;
+    font-weight: 500;
+    word-break: break-word;
+  }
 
-    &:hover {
-      transform: scale(1.05);
-      color: #d8ffd0;
+  @media (max-width: 1024px) {
+    a{
+      font-size:20px;
     }
   }
 
-  p {
-    margin: 6px 0 0 0;
-    font-size: 13px;
-    color: rgba(230,242,255,0.8);
+  @media (max-width: 480px) {
+    a {
+      font-size: 18px;
+    }
   }
 `;
 
 export const SocialRow = styled.div`
   display: flex;
-  justify-content: center;
-  gap: 12px;
+  gap: 14px;
 `;
 
 export const SocialLink = styled.a`
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-
-  padding: 8px 14px;
-  border-radius: 8px;
-  background: rgba(255,255,255,0.06);
+  font-size: 15px;
   font-weight: 600;
-  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 6px;
 
-  transition: all 0.2s ease;
+  transition: background 0.2s ease;
 
   &:hover {
-    transform: translateY(-3px);
-    background: rgba(255,255,255,0.12);
-  }
-
-  &::after {
-    display: none;
+    background: rgba(255, 255, 255, 0.08);
   }
 `;
 
 export const BottomBar = styled.div`
   display: flex;
-  flex-direction: column;
   align-items: center;
-  gap: 12px;
-
-  /* Desktop */
-  @media (min-width: 768px) {
-    flex-direction: row;
-    justify-content: space-between;
+  gap: 10px;
+  justify-content: space-between;
+  
+    @media (max-width: 1024px) {
+    flex-direction: column;
+    justify-content: center;
   }
 `;
 
 export const IMG = styled.img`
-  width: 110px;
+  width: 90px;
 
-  @media (min-width: 768px) {
-    width: 120px;
+  @media (max-width: 1024px) {
+    width: 200px;
+    text-align: center;
   }
 `;
 
 export const Rights = styled.p`
   margin: 0;
-  font-size: 13px;
+  font-size: 14px;
   text-align: center;
-  color: rgba(230,242,255,0.85);
 
-  @media (min-width: 768px) {
-    text-align: right;
-    font-size: 14px;
+  @media (max-width: 1024px) {
+      font-size:20px;
+  }
+  @media (max-width: 480px) {
+    font-size: 18px;
   }
 `;
 
@@ -153,12 +120,11 @@ export const NavLinks = styled.div`
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
+  gap: 10px;
 
   a {
-    color: rgba(230,242,255,0.9);
-    font-weight: 600;
     font-size: 14px;
+    font-weight: 500;
   }
 `;
 
