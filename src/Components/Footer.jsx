@@ -23,7 +23,6 @@ function Footer() {
         <InfoRow>
           <ContactItem>
             <a href="tel:+542805052239">(280) 505-2239</a>
-            <p>DARA ROMERO — Secretaria del COCICH</p>
           </ContactItem>
 
           <ContactItem>

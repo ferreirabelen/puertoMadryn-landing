@@ -50,7 +50,6 @@ export const LogoImg = styled.img`
   will-change: transform, filter;
   transition: transform 260ms cubic-bezier(.2,.8,.2,1), filter 260ms cubic-bezier(.2,.8,.2,1);
 
-  /* Hover: only the hovered logo animates (others remain static) */
   &:hover,
   &:focus-visible {
     transform: translateY(-6px) scale(1.08);
@@ -58,8 +57,8 @@ export const LogoImg = styled.img`
     cursor: pointer;
   }
 
-  @media (max-width: 700px) {
-    max-width: 100px;
-    max-height: 50px;
-  }
+  @media (max-width: 1024px) {
+      max-width: 200px;
+      max-height: 70px;
+    }
 `;

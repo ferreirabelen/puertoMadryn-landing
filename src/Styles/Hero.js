@@ -44,7 +44,7 @@ export const Logo = styled.img`
   margin-bottom: 10px;
 
   @media (max-width: 1024px) {
-    width: 400px;
+    width: 500px;
   }
 
   @media (max-width: 480px) {
@@ -108,7 +108,7 @@ export const InfoItem = styled.div`
   color: #064473;
 
   box-shadow: 0 6px 16px rgba(2, 24, 48, 0.1);
-  
+
   @media (max-width: 1024px) {
     font-size: 18px;
   }

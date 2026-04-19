@@ -1,9 +1,10 @@
+
 import styled from "styled-components";
 
 export const FooterWrapper = styled.footer`
   background: #064473;
   color: #e6f2ff;
-  padding: 36px 16px;
+  padding: 40px 16px 28px;
 
   a {
     color: inherit;
@@ -32,80 +33,82 @@ export const TopSection = styled.div`
   display: flex;
   flex-direction: column;
   align-items: center;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
-  padding-bottom: 14px;
-  margin-bottom: 8px;
-  gap: 12px;
+  text-align: center;
 
-   @media (max-width: 768px) {
-    flex-direction: column;
-    gap: 15px;
-    align-items: center;
-    text-align: center;
-  }
+  gap: 20px;
+  padding-bottom: 20px;
+  margin-bottom: 12px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
 `;
-
 
 export const TitleSection = styled.div`
-  text-align: center;
-  font-size: 16px;
-  max-width: 560px;
-
-  @media (max-width: 480px) {
-    font-size: 16px;
-  }
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 1px;
 `;
-
 
 export const InfoRow = styled.div`
   display: flex;
-  gap: 20px;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
 
-  @media (max-width: 768px) {
+  /* Tablet */
+  @media (min-width: 600px) {
+    flex-direction: row;
     justify-content: center;
+    gap: 40px;
   }
 `;
 
 export const ContactItem = styled.div`
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
   a {
-    color: white;
     font-size: 15px;
-    transition: transform 0.3s ease, color 0.3s ease;
+    font-weight: 600;
+    color: white;
+    transition: transform 0.25s ease, color 0.25s ease;
 
     &:hover {
-      transform: scale(1.06);
+      transform: scale(1.05);
       color: #d8ffd0;
     }
   }
+
   p {
     margin: 6px 0 0 0;
-    font-size: 12px;
-    color: rgba(230,242,255,0.85);
-    font-weight: 500;
+    font-size: 13px;
+    color: rgba(230,242,255,0.8);
   }
 `;
 
 export const SocialRow = styled.div`
   display: flex;
+  justify-content: center;
   gap: 12px;
-  align-items: center;
 `;
 
 export const SocialLink = styled.a`
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 6px 10px;
+  justify-content: center;
+
+  padding: 8px 14px;
   border-radius: 8px;
-  background: rgba(255,255,255,0.04);
-  color: #e6f2ff;
-  text-decoration: none;
+  background: rgba(255,255,255,0.06);
   font-weight: 600;
-  transition: transform 0.18s ease, background 0.18s ease;
+  font-size: 14px;
+
+  transition: all 0.2s ease;
 
   &:hover {
-    transform: translateY(-4px);
-    background: rgba(255,255,255,0.06);
+    transform: translateY(-3px);
+    background: rgba(255,255,255,0.12);
   }
 
   &::after {
@@ -113,45 +116,49 @@ export const SocialLink = styled.a`
   }
 `;
 
-/* Newsletter removed per user request */
-
-
 export const BottomBar = styled.div`
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
-  padding-top: 10px;
+  gap: 12px;
 
-  @media (max-width: 768px) {
-    flex-direction: column;
-    gap: 10px;
+  /* Desktop */
+  @media (min-width: 768px) {
+    flex-direction: row;
+    justify-content: space-between;
   }
 `;
 
 export const IMG = styled.img`
-  width: 120px;
+  width: 110px;
+
+  @media (min-width: 768px) {
+    width: 120px;
+  }
 `;
 
 export const Rights = styled.p`
   margin: 0;
-  font-size: 16px;
-  text-align: right;
+  font-size: 13px;
+  text-align: center;
+  color: rgba(230,242,255,0.85);
 
-  @media (max-width: 768px) {
-    text-align: center;
-  }
-
-  @media (max-width: 480px) {
-    font-size: 16px;
+  @media (min-width: 768px) {
+    text-align: right;
+    font-size: 14px;
   }
 `;
 
 export const NavLinks = styled.div`
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 12px;
-  align-items: center;
 
-  a { color: rgba(230,242,255,0.9); text-decoration: none; font-weight: 600; }
-
-  @media (max-width: 480px) { flex-wrap: wrap; justify-content: center; }
+  a {
+    color: rgba(230,242,255,0.9);
+    font-weight: 600;
+    font-size: 14px;
+  }
 `;
+
