@@ -1,0 +1,23 @@
+import { useState } from 'react'
+import Navbar from "./Components/Navbar"
+import Hero from './Components/Hero'
+import EventInfo from './Components/EventInfo'
+import Marcas from './Components/Marcas'
+import Tickets from './Components/Tickets'
+import Footer from './Components/Footer'
+
+function App() {
+
+  return (
+    <>
+    <Navbar /> 
+     <Hero /> 
+     <EventInfo/>
+     <Marcas/>
+     <Tickets/>
+     <Footer/>
+    </>
+  )
+}
+
+export default App

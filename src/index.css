@@ -1,0 +1,21 @@
+:root {
+  font-family: system-ui ;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+  body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #FFFFFF;
+    color: #6b6b6b;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Lato', sans-serif;
+    color: #064473;
+    text-transform: uppercase;
+  }
