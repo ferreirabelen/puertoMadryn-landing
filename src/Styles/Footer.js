@@ -3,7 +3,7 @@ import styled from "styled-components";
 export const FooterWrapper = styled.footer`
   background: #064473;
   color: #e6f2ff;
-  padding: 48px 20px;
+  padding: 36px 16px;
 
   a {
     color: inherit;
@@ -33,9 +33,9 @@ export const TopSection = styled.div`
   flex-direction: column;
   align-items: center;
   border-bottom: 1px solid rgba(255, 255, 255, 0.3);
-  padding-bottom: 20px;
-  margin-bottom: 10px;
-  gap: 20px;
+  padding-bottom: 14px;
+  margin-bottom: 8px;
+  gap: 12px;
 
    @media (max-width: 768px) {
     flex-direction: column;
@@ -48,8 +48,8 @@ export const TopSection = styled.div`
 
 export const TitleSection = styled.div`
   text-align: center;
-  font-size: 18px;
-  max-width: 600px;
+  font-size: 16px;
+  max-width: 560px;
 
   @media (max-width: 480px) {
     font-size: 16px;
@@ -69,7 +69,7 @@ export const InfoRow = styled.div`
 export const ContactItem = styled.div`
   a {
     color: white;
-    font-size: 16px;
+    font-size: 15px;
     transition: transform 0.3s ease, color 0.3s ease;
 
     &:hover {
@@ -79,7 +79,7 @@ export const ContactItem = styled.div`
   }
   p {
     margin: 6px 0 0 0;
-    font-size: 13px;
+    font-size: 12px;
     color: rgba(230,242,255,0.85);
     font-weight: 500;
   }
@@ -87,7 +87,7 @@ export const ContactItem = styled.div`
 
 export const SocialRow = styled.div`
   display: flex;
-  gap: 16px;
+  gap: 12px;
   align-items: center;
 `;
 
@@ -95,8 +95,8 @@ export const SocialLink = styled.a`
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 8px 12px;
-  border-radius: 10px;
+  padding: 6px 10px;
+  border-radius: 8px;
   background: rgba(255,255,255,0.04);
   color: #e6f2ff;
   text-decoration: none;
@@ -129,12 +129,12 @@ export const BottomBar = styled.div`
 `;
 
 export const IMG = styled.img`
-  width: 80px;
+  width: 64px;
 `;
 
 export const Rights = styled.p`
   margin: 0;
-  font-size: 18px;
+  font-size: 16px;
   text-align: right;
 
   @media (max-width: 768px) {
@@ -148,7 +148,7 @@ export const Rights = styled.p`
 
 export const NavLinks = styled.div`
   display: flex;
-  gap: 18px;
+  gap: 12px;
   align-items: center;
 
   a { color: rgba(230,242,255,0.9); text-decoration: none; font-weight: 600; }

@@ -18,83 +18,83 @@ export const Container = styled.section`
   padding: 40px 20px;
 
   @media (max-width: 1200px) {
-    min-height: 80vh;
+    min-height: 75vh;
     padding: 36px 18px;
   }
 
   @media (max-width: 768px) {
-    min-height: 75vh;
-    padding: 32px 16px;
+    min-height: 70vh;
+    padding: 28px 14px;
     background-position: center top;
   }
 
   @media (max-width: 480px) {
-    min-height: 65vh;
-    padding: 24px 12px;
+    min-height: 60vh;
+    padding: 20px 10px;
   }
 `;
 
 export const Content = styled.div`
   text-align: center;
-  max-width: 800px;
-  padding: 20px;
+  max-width: 760px;
+  padding: 16px;
   display: flex;
   flex-direction: column;
   align-items: center;
 `;
 
 export const Logo = styled.img`
-  width: 350px;
+  width: 260px;
   margin-bottom: 0;
 
   @media (max-width: 1400px) {
-    width: 300px;
+    width: 220px;
   }
 
   @media (max-width: 1024px) {
-    width: 260px;
+    width: 200px;
   }
 
   @media (max-width: 768px) {
-    width: 180px;
+    width: 160px;
   }
 
   @media (max-width: 480px) {
-    width: 140px;
+    width: 120px;
   }
 `;
 
 export const Title = styled.h1`
-  font-size: 56px;
+  font-size: 44px;
   font-weight: 700;
   line-height: 1.1;
   margin: 4px 0 8px;
 
   @media (max-width: 1400px) {
-    font-size: 48px;
-  }
-
-  @media (max-width: 1024px) {
     font-size: 40px;
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 1024px) {
     font-size: 34px;
   }
 
-  @media (max-width: 480px) {
+  @media (max-width: 768px) {
     font-size: 28px;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 22px;
   }
 `;
 
 export const Subtitle = styled.h2`
-  font-size: 20px;
+  font-size: 18px;
   color: #064473;
   margin-bottom: 30px;
   cursor: pointer;
   letter-spacing: 1px;
   @media (max-width: 480px) {
-    font-size: 14px;
+    font-size: 13px;
     margin-bottom: 20px;
   }
 `;
@@ -102,45 +102,45 @@ export const Subtitle = styled.h2`
 export const InfoRow = styled.div`
   display: flex;
   justify-content: center;
-  gap: 20px;
+  gap: 14px;
   cursor: pointer;
-  margin-bottom: 30px;
+  margin-bottom: 22px;
   flex-wrap: wrap;
 `;
 
 export const InfoItem = styled.div`
   background: rgba(255, 255, 255, 0.14);
-  padding: 12px 20px;
-  border-radius: 12px;
+  padding: 10px 16px;
+  border-radius: 10px;
   backdrop-filter: blur(6px);
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 700;
   color: #064473;
-  letter-spacing: 0.4px;
-  box-shadow: 0 8px 20px rgba(2,24,48,0.12);
+  letter-spacing: 0.3px;
+  box-shadow: 0 6px 16px rgba(2,24,48,0.10);
   transition: transform 0.18s ease, box-shadow 0.18s ease;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 
   &:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 14px 34px rgba(2,24,48,0.18);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(2,24,48,0.14);
   }
 `;
 
 export const Button = styled.button`
   background: #3F779D;
   border: none;
-  padding: 16px 32px;
+  padding: 12px 28px;
   color: white;
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 600;
   cursor: pointer;
   border-radius: 8px;
-  transition: all 0.3s ease;
+  transition: all 0.25s ease;
 
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
 
   &:hover {
     background: #064473;
@@ -148,16 +148,16 @@ export const Button = styled.button`
   }
 
   &:active {
-    transform: scale(0.97);
+    transform: scale(0.98);
   }
 
   @media (max-width: 768px) {
-    padding: 12px 24px;
+    padding: 10px 22px;
     font-size: 14px;
   }
 
   @media (max-width: 480px) {
-    padding: 10px 18px;
+    padding: 8px 16px;
     font-size: 13px;
   }
 `;

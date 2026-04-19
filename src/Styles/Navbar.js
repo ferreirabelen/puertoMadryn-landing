@@ -11,7 +11,7 @@ export const Header = styled.header`
   align-items: center;
   justify-content: space-between;
 
-  padding: 10px 20px;
+  padding: 8px 16px;
   box-sizing: border-box;
 
   background: rgba(6, 68, 115, 0.7);
@@ -27,12 +27,12 @@ export const Logo = styled.div`
 
   .logo-desktop {
     display: block;
-    width: 70px;
+    width: 56px;
   }
 
   .logo-mobile {
     display: none;
-    width: 50px;
+    width: 40px;
   }
 
   @media (max-width: 480px) {
@@ -48,7 +48,7 @@ export const Logo = styled.div`
 
 export const Hamburger = styled.button`
   display: none;
-  font-size: 2rem;
+  font-size: 1.6rem;
   background: none;
   border: none;
   color: white;
@@ -67,7 +67,7 @@ export const Menu = styled.nav`
   ul {
     display: flex;
     list-style: none;
-    gap: 24px;
+    gap: 16px;
     padding: 0;
     margin: 0;
   }
@@ -84,18 +84,18 @@ export const Menu = styled.nav`
     background: rgba(6, 68, 115, 0.95);
     backdrop-filter: blur(10px);
 
-    width: 220px;
-    padding: 0.75rem 1rem;
+    width: 200px;
+    padding: 0.5rem 0.75rem;
     border-radius: 12px;
 
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 
-    ul {
-      flex-direction: column;
-      gap: 12px;
-      padding: 8px 0;
-      width: 100%;
-    }
+      ul {
+        flex-direction: column;
+        gap: 10px;
+        padding: 6px 0;
+        width: 100%;
+      }
   }
 `;
 
@@ -103,7 +103,7 @@ export const LI = styled.li`
   a {
     color: white;
     text-decoration: none;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 500;
     letter-spacing: 0.5px;
 
