@@ -1,16 +1,8 @@
 import styled from "styled-components";
 
 export const Section = styled.section`
-  padding: 40px 20px;
+  padding: 60px 20px;
   background: #ffffff;
-
-  @media (max-width: 768px) {
-    padding: 60px 16px;
-  }
-
-  @media (max-width: 480px) {
-    padding: 50px 14px;
-  }
 `;
 
 export const Container = styled.div`
@@ -20,99 +12,92 @@ export const Container = styled.div`
 `;
 
 export const Title = styled.h2`
-  font-size: 32px;
+  font-size: 28px;
   color: #064473;
   margin-bottom: 20px;
-  position: relative;
+  display: inline-block;
 
   &::after {
     content: "";
     display: block;
-    width: 30%;
+    width: 100%;
     height: 3px;
     background: #e6e9ec;
     margin: 8px auto 0;
     border-radius: 2px;
   }
 
-  @media (max-width: 1024px) {
-    font-size: 40px;
+  @media (min-width: 768px) {
+    font-size: 32px;
   }
 
-  @media (max-width: 480px) {
-    font-size: 30px;
+  @media (min-width: 1024px) {
+    font-size: 36px;
   }
 `;
 
 export const Description = styled.p`
-  font-size: 16px;
-  color: #6b6b6b;
-  max-width: 700px;
-  margin: 0 auto 40px;
-  line-height: 1.5;
+  font-size: 16.5px;
+  color: #444;
+  max-width: 650px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
 
-  @media (max-width: 1024px) {
-    font-size: 20px;
+  @media (min-width: 768px) {
+    font-size: 17px;
   }
 
-  @media (max-width: 480px) {
+  @media (min-width: 1024px) {
     font-size: 18px;
   }
 `;
 
-
 export const Cards = styled.div`
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 20px;
-  margin-bottom: 40px;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 30px;
 
-  @media (max-width: 1024px) {
-     flex-direction: column;
-    align-items: stretch;
-    gap: 16px;
-    margin-bottom: 28px;
-    padding: 0 8px;
+  @media (min-width: 768px) {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 `;
 
 export const Card = styled.div`
   background: #f5f9fc;
-  padding: 24px;
-  border-radius: 14px;
+  padding: 16px;
+  border-radius: 12px;
   color: #064473;
   font-size: 16px;
   text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+  cursor: pointer;
 
   transition: all 0.25s ease;
 
   &:hover {
-    transform: translateY(-4px);
+    transform: translateY(-3px);
     background: #3f779d;
     color: white;
   }
-  @media (max-width: 600px) {
-    width: 100%;
-    max-width: none;
-    padding: 18px 16px;
-    box-sizing: border-box;
-  }
 
-  @media (max-width: 1024px) {
-    font-size: 20px;
+  @media (min-width: 768px) {
+    width: auto ;
+    font-size: 16.5px;
   }
 `;
 
 export const Audience = styled.p`
-  font-size: 14px;
-  color: #6b6b6b;
-  max-width: 750px;
+  font-size: 14.5px;
+  color: #666;
+  max-width: 700px;
   margin: 0 auto;
-  line-height: 1.5;
+  line-height: 1.6;
 
-  @media (max-width: 768px) {
-    font-size: 13px;
-    padding: 0 10px;
+  @media (min-width: 768px) {
+    font-size: 15px;
   }
 `;

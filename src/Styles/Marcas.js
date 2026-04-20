@@ -1,8 +1,8 @@
 import styled from "styled-components";
 
 export const Section = styled.section`
-  padding: 48px 16px;
-  background: #064473; /* azul de la paleta */
+  padding: 30px 16px;
+  background: #064473;
   color: white;
 `;
 
@@ -13,27 +13,30 @@ export const Container = styled.div`
 `;
 
 export const Title = styled.h2`
-  display: block;
-  width: max-content;
-  margin: 0 auto 8px;
-  font-size: 30px;
+  display: inline-block;
+  margin-bottom: 16px;
+  font-size: 26px;
   color: #ffffff;
   font-weight: 700;
   position: relative;
-  padding-bottom: 10px;
+  padding-bottom: 8px;
 
   &::after {
     content: "";
     display: block;
     width: 100%;
-    height: 4px;
+    height: 3px;
     background: #e6e9ec;
-    margin-top: 8px;
+    margin-top: 6px;
     border-radius: 2px;
   }
-    
-  @media (max-width: 1024px) {
-    font-size: 40px;
+
+  @media (min-width: 768px) {
+    font-size: 30px;
+  }
+
+  @media (min-width: 1024px) {
+    font-size: 34px;
   }
 `;
 
@@ -41,28 +44,29 @@ export const LogosRow = styled.div`
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 24px;
-  margin-top: 12px;
+  gap: 20px;
+  margin-top: 16px;
   flex-wrap: wrap;
 `;
 
 export const LogoImg = styled.img`
-  max-width: 120px;
-  max-height: 60px;
+  max-width: 130px;
+  max-height: 70px;
   object-fit: contain;
-  filter: none;
-  will-change: transform, filter;
-  transition: transform 260ms cubic-bezier(.2,.8,.2,1), filter 260ms cubic-bezier(.2,.8,.2,1);
 
-  &:hover,
-  &:focus-visible {
-    transform: translateY(-6px) scale(1.08);
-    filter: drop-shadow(0 8px 22px rgba(0,0,0,0.22));
+  transition: transform 0.25s ease, filter 0.25s ease;
+
+  &:hover {
+    transform: translateY(-4px) scale(1.05);
+    filter: drop-shadow(0 6px 18px rgba(0,0,0,0.2));
     cursor: pointer;
   }
 
-  @media (max-width: 1024px) {
-      max-width: 200px;
-      max-height: 70px;
-    }
+  @media (min-width: 768px) {
+    max-width: 140px;
+  }
+
+  @media (min-width: 1024px) {
+    max-width: 140px;
+  }
 `;

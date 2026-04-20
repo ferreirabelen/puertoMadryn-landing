@@ -3,7 +3,7 @@ import styled from "styled-components";
 export const FooterWrapper = styled.footer`
   background: #064473;
   color: #e6f2ff;
-  padding: 30px 16px;
+  padding: 40px 16px;
 
   a {
     color: inherit;
@@ -16,61 +16,57 @@ export const TopSection = styled.div`
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 18px;
+  gap: 16px;
 
   border-bottom: 1px solid rgba(255, 255, 255, 0.25);
-  padding-bottom: 18px;
-  margin-bottom: 14px;
+  padding-bottom: 20px;
+  margin-bottom: 16px;
 `;
 
 export const TitleSection = styled.div`
   font-size: 20px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.5px;
 
-  @media (max-width: 1024px) {
-      font-size:28px;
+  @media (min-width: 768px) {
+    font-size: 22px;
   }
 `;
 
 export const InfoRow = styled.div`
   display: flex;
-  gap: 12px;
+  gap: 10px;
   align-items: center;
+  flex-direction: column;
 
-  @media (max-width: 1024px) {
-    flex-direction: column;
+  @media (min-width: 768px) {
+    flex-direction: row;
     justify-content: center;
+    gap: 20px;
   }
 `;
 
 export const ContactItem = styled.div`
   a {
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 500;
     word-break: break-word;
   }
 
-  @media (max-width: 1024px) {
-    a{
-      font-size:20px;
-    }
-  }
-
-  @media (max-width: 480px) {
+  @media (min-width: 768px) {
     a {
-      font-size: 18px;
+      font-size: 16px;
     }
   }
 `;
 
 export const SocialRow = styled.div`
   display: flex;
-  gap: 14px;
+  gap: 12px;
 `;
 
 export const SocialLink = styled.a`
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 600;
   padding: 6px 10px;
   border-radius: 6px;
@@ -84,35 +80,31 @@ export const SocialLink = styled.a`
 
 export const BottomBar = styled.div`
   display: flex;
+  flex-direction: column;
   align-items: center;
   gap: 10px;
-  justify-content: space-between;
-  
-    @media (max-width: 1024px) {
-    flex-direction: column;
-    justify-content: center;
+
+  @media (min-width: 768px) {
+    flex-direction: row;
+    justify-content: space-between;
   }
 `;
 
 export const IMG = styled.img`
-  width: 90px;
+  width: 80px;
 
-  @media (max-width: 1024px) {
-    width: 200px;
-    text-align: center;
+  @media (min-width: 768px) {
+    width: 100px;
   }
 `;
 
 export const Rights = styled.p`
   margin: 0;
-  font-size: 14px;
+  font-size: 13px;
   text-align: center;
 
-  @media (max-width: 1024px) {
-      font-size:20px;
-  }
-  @media (max-width: 480px) {
-    font-size: 18px;
+  @media (min-width: 768px) {
+    font-size: 14px;
   }
 `;
 
@@ -127,4 +119,3 @@ export const NavLinks = styled.div`
     font-weight: 500;
   }
 `;
-

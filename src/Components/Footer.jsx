@@ -31,7 +31,7 @@ function Footer() {
         </InfoRow>
 
         <SocialRow>
-          <SocialLink href="#" aria-label="Instagram">Instagram</SocialLink>
+          <SocialLink target="_blank" href="https://www.instagram.com/colegioinmobiliario.ch" aria-label="Instagram">Instagram</SocialLink>
         </SocialRow>
       </TopSection>
 
