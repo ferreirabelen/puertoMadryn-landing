@@ -3,12 +3,14 @@ import styled from "styled-components";
 export const Section = styled.section`
   padding: 60px 16px;
   background: #ffffff;
+  
 `;
 
 export const Container = styled.div`
   max-width: 1100px;
   margin: 0 auto;
   text-align: center;
+
 `;
 
 export const Title = styled.h2`
