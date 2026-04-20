@@ -1,5 +1,5 @@
 import React from "react";
-import { Section, Container, Title, LogosRow, LogoImg } from "../Styles/Marcas";
+import {Section, Container, Title, LogosRow, LogoImg} from "../Styles/Marcas";
 import logo2 from "../img/logo2.png";
 import logo3 from "../img/logo3.png";
 import logo4 from "../img/logo4.png";

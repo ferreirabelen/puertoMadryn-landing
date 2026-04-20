@@ -1,14 +1,5 @@
 import { motion } from "framer-motion";
-import {
-  Container,
-  Content,
-  Title,
-  Subtitle,
-  InfoRow,
-  InfoItem,
-  Button,
-  Logo
-} from "../Styles/Hero";
+import {Container, Content, Title, Subtitle, InfoRow, InfoItem, Button, Logo} from "../Styles/Hero";
 
 import logo from "../img/logo.png";
 

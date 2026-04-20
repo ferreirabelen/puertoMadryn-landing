@@ -4,6 +4,7 @@ import Hero from './Components/Hero'
 import EventInfo from './Components/EventInfo'
 import Marcas from './Components/Marcas'
 import Tickets from './Components/Tickets'
+import Oradores from './Components/Oradores'
 import Footer from './Components/Footer'
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
      <EventInfo/>
      <Marcas/>
      <Tickets/>
+     <Oradores/>
      <Footer/>
     </>
   )

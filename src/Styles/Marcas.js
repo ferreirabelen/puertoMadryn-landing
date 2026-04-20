@@ -1,9 +1,24 @@
 import styled from "styled-components";
+import bg from "../img/fondo.jpg";
+
 
 export const Section = styled.section`
-  padding: 30px 16px;
-  background: #064473;
+  padding: 60px 16px;
+
+  background: linear-gradient(
+      rgba(6, 68, 115, 0.75),
+      rgba(6, 68, 115, 0.8)
+    ),
+    url(${bg});
+
+  background-size: cover;
+  background-position: center;
+
   color: white;
+
+  @media (min-width: 768px) {
+    background-attachment: fixed;
+  }
 `;
 
 export const Container = styled.div`

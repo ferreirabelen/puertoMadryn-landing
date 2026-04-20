@@ -1,16 +1,5 @@
-import {
-  FooterWrapper,
-  TopSection,
-  TitleSection,
-  InfoRow,
-  ContactItem,
-  SocialRow,
-  SocialLink,
-  BottomBar,
-  IMG,
-  Rights,
-  NavLinks
-} from "../Styles/Footer";
+import {FooterWrapper, TopSection, TitleSection, InfoRow, ContactItem, SocialRow, SocialLink, 
+  BottomBar, IMG, Rights, NavLinks} from "../Styles/Footer";
 
 import logo from "../img/cocichgris.png";
 

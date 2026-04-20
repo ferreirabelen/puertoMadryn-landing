@@ -1,11 +1,11 @@
 import styled from "styled-components";
-import bg from "../img/ballena.avif";
+import bg from "../img/background.jpg";
 
 export const Container = styled.section`
   min-height: 85vh;
   background: linear-gradient(
-      rgba(237, 243, 247, 0.85),
-      rgba(194, 220, 239, 0.9)
+      rgba(237, 243, 247, 0.70),
+      rgba(194, 220, 239, 0.7)
     ),
     url(${bg});
   background-size: cover;

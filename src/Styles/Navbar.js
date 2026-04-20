@@ -12,15 +12,12 @@ export const Header = styled.header`
   justify-content: space-between;
 
   padding: 10px 16px;
+  box-sizing: border-box;
 
   background: rgba(6, 68, 115, 0.8);
   backdrop-filter: blur(10px);
 
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-
-  @media (max-width: 768px) {
-    padding: 0px;
-  }
 `;
 
 export const Logo = styled.div`
@@ -41,7 +38,6 @@ export const Hamburger = styled.button`
 
   @media (max-width: 768px) {
     display: block;
-    left: 20px;
   }
 `;
 
@@ -64,15 +60,40 @@ export const Menu = styled.nav`
     background: rgba(6, 68, 115, 0.95);
     backdrop-filter: blur(12px);
 
-    display: ${({ open }) => (open ? "flex" : "none")};
+    display: flex;
     align-items: center;
     justify-content: center;
+
+    opacity: ${({ open }) => (open ? "1" : "0")};
+    transform: ${({ open }) =>
+      open ? "translateY(0)" : "translateY(-20px)"};
+
+    pointer-events: ${({ open }) => (open ? "auto" : "none")};
+
+    transition: opacity 0.3s ease, transform 0.3s ease;
 
     ul {
       flex-direction: column;
       gap: 30px;
       text-align: center;
     }
+  }
+`;
+
+export const CloseBtn = styled.button`
+  display: none;
+
+  @media (max-width: 768px) {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+    background: none;
+    border: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
   }
 `;
 
@@ -90,7 +111,7 @@ export const LI = styled.li`
     }
 
     @media (max-width: 768px) {
-      font-size: 22px;
+      font-size: 20px;
       font-weight: 600;
     }
   }

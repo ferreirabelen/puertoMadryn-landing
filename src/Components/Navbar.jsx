@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Header, Logo, Hamburger, Menu, LI } from "../Styles/Navbar";
+import {Header, Logo, Hamburger, Menu, LI, CloseBtn} from "../Styles/Navbar";
 import { HashLink } from "react-router-hash-link";
 import favicon from "../img/favicon.png";
 
@@ -8,20 +8,23 @@ function Navbar() {
 
   const scrollWithOffset = (el) => {
     const yCoordinate = el.getBoundingClientRect().top + window.pageYOffset;
-    const header = document.querySelector('header');
-    const yOffset = header ? -header.offsetHeight - 8 : -80; // small extra gap
-    window.scrollTo({ top: yCoordinate + yOffset, behavior: 'smooth' });
+    const header = document.querySelector("header");
+    const yOffset = header ? -header.offsetHeight - 8 : -80;
+
+    window.scrollTo({ top: yCoordinate + yOffset, behavior: "smooth" });
   };
 
   return (
     <Header>
       <Logo onClick={() => (window.location.href = "/")}>
-        <img src={favicon} alt="logo" className="logo-desktop" />
+        <img src={favicon} alt="logo" />
       </Logo>
 
-      <Hamburger onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? "✕" : "☰"}</Hamburger>
+      <Hamburger onClick={() => setMenuOpen(true)}>☰</Hamburger>
 
       <Menu open={menuOpen}>
+        <CloseBtn onClick={() => setMenuOpen(false)}>✕</CloseBtn>
+
         <ul>
           <LI>
             <HashLink to="#hero" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
