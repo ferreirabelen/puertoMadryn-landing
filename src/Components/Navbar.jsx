@@ -15,14 +15,12 @@ function Navbar() {
 
   return (
     <Header>
-      <Logo>
+      <Logo onClick={() => (window.location.href = "/")}>
         <img src={favicon} alt="logo" className="logo-desktop" />
         <img src={favicon} alt="logo" className="logo-mobile" />
       </Logo>
 
-      <Hamburger onClick={() => setMenuOpen(!menuOpen)}>
-        {menuOpen ? "✕" : "☰"}
-      </Hamburger>
+      <Hamburger onClick={() => setMenuOpen(!menuOpen)}>☰</Hamburger>
 
       <Menu open={menuOpen}>
         <ul>

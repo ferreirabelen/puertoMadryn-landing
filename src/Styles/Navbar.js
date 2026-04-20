@@ -48,13 +48,13 @@ export const Logo = styled.div`
 
 export const Hamburger = styled.button`
   display: none;
-  font-size: 1.6rem;
+  font-size: 2rem;
   background: none;
   border: none;
   color: white;
   cursor: pointer;
 
-  @media (max-width: 768px) {
+  @media (max-width: 1024px) {
     display: block;
     z-index: 1100;
   }
@@ -72,14 +72,13 @@ export const Menu = styled.nav`
     margin: 0;
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 1024px) {
     display: ${({ open }) => (open ? "flex" : "none")};
 
     flex-direction: column;
-    align-items: flex-start;
     position: absolute;
-    top: 62px;
-    right: 16px;
+    top: 70px;
+    right: 20px;
 
     background: rgba(6, 68, 115, 0.95);
     backdrop-filter: blur(10px);
@@ -128,5 +127,9 @@ export const LI = styled.li`
     &:hover::after {
       width: 100%;
     }
+
+    @media (max-width: 1024px) {
+    font-size:18px;
+  }
   }
 `;
