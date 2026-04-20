@@ -45,6 +45,12 @@ function Navbar() {
           </LI>
 
           <LI>
+            <HashLink to="#oradores" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
+              ORADORES
+            </HashLink>
+          </LI>
+
+          <LI>
             <HashLink to="#footer" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
               CONTACTO
             </HashLink>
