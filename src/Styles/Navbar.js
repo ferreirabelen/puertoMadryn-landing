@@ -94,6 +94,7 @@ export const CloseBtn = styled.button`
     color: white;
     font-size: 32px;
     cursor: pointer;
+    
   }
 `;
 
@@ -113,6 +114,7 @@ export const LI = styled.li`
     @media (max-width: 768px) {
       font-size: 20px;
       font-weight: 600;
+
     }
   }
 `;
