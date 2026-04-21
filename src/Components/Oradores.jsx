@@ -1,8 +1,8 @@
 import { Section, Container, Title, MainSpeakers, SpeakerCard, SpeakerImg, Name, Role, SocialLink, GridSpeakers
 } from "../Styles/Oradores";
 import { speakers } from "../data/Speakers";
-import persona1 from "../img/DamianD.webp";
-import persona2 from "../img/LilianaP.png";
+import persona1 from "../img/orador1.webp";
+import persona2 from "../img/orador2.png";
 
 
 const Oradores = () => {
