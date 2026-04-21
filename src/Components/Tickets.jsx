@@ -1,10 +1,44 @@
 import { useState } from "react";
 import {
-  Section, Container, Title, Subtitle, Content, Cards, Card, Button, Form, FormHeader, FormGrid, FormGroup,
-  Input, Select, Label, SubmitWrapper } from "../Styles/Tickets";
+  Section, Container, Title, Subtitle, Content, Cards, Card, Button, Form,
+  FormHeader, FormGrid, FormGroup, Input, Select, Label, SubmitWrapper, Message
+} from "../Styles/Tickets";
 
 const Tickets = () => {
   const [condicion, setCondicion] = useState("");
+  const [errors, setErrors] = useState({});
+  const [status, setStatus] = useState(null);
+
+  const validate = (data) => {
+    const newErrors = {};
+
+    if (!data.nombre.trim()) newErrors.nombre = "El nombre es obligatorio";
+    if (!data.domicilio.trim()) newErrors.domicilio = "El domicilio es obligatorio";
+    if (!data.condicion) newErrors.condicion = "Seleccioná una condición";
+
+    if (!data.email) {
+      newErrors.email = "El email es obligatorio";
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
+      newErrors.email = "Email inválido";
+    }
+
+    if (!data.celular) {
+      newErrors.celular = "El celular es obligatorio";
+    } else if (!/^\d{8,15}$/.test(data.celular.replace(/\s/g, ""))) {
+      newErrors.celular = "Número inválido";
+    }
+
+    // validaciones según condición
+    if (data.condicion === "matriculado" && !data.matricula) {
+      newErrors.matricula = "Ingresá tu matrícula";
+    }
+
+    if (data.condicion === "director" && !data.codigo) {
+      newErrors.codigo = "Ingresá el código de acceso";
+    }
+
+    return newErrors;
+  };
 
   return (
     <Section id="entradas">
@@ -13,112 +47,172 @@ const Tickets = () => {
         <Subtitle>Completá tu inscripción y asegurá tu lugar en el evento.</Subtitle>
 
         <Content>
-          <Form>
+          <Form
+            onSubmit={async (e) => {
+              e.preventDefault();
+
+              const form = e.target;
+
+              const data = {
+                nombre: form.nombre.value,
+                domicilio: form.domicilio.value,
+                condicion: condicion,
+                email: form.email.value,
+                celular: form.celular.value,
+                empresa: form.empresa.value,
+                matricula: form.matricula?.value || "",
+                codigo: form.codigo?.value || "",
+              };
+
+              const validationErrors = validate(data);
+
+              if (Object.keys(validationErrors).length > 0) {
+                setErrors(validationErrors);
+                setStatus(null);
+                return;
+              }
+
+              setErrors({});
+              setStatus(null);
+
+              try {
+                await fetch(
+                  "https://script.google.com/macros/s/AKfycbycdw4J79wWrzi7L_8JJZUrJDOYd-9xmGkEq6iMzttpMHo-UlVLuX4s0kqW51eykho1Bw/exec",
+                  {
+                    method: "POST",
+                    mode: "no-cors",
+                    body: JSON.stringify(data),
+                  }
+                );
+
+                setStatus("success");
+              } catch (error) {
+                console.error(error);
+                setStatus("error");
+              }
+            }}
+          >
             <FormHeader>
               <div>
                 <h3>Formulario de inscripción</h3>
-                <p>Ingresá tus datos y seleccioná tu condición para avanzar al pago o confirmación.</p>
+                <p>Ingresá tus datos y seleccioná tu condición.</p>
               </div>
             </FormHeader>
 
             <FormGrid>
               <FormGroup>
-                <Label htmlFor="nombre">Nombre</Label>
-                <Input id="nombre" type="text" placeholder="Tu nombre completo" />
+                <Label>Nombre</Label>
+                <Input name="nombre" />
+                {errors.nombre && <small style={{ color: "red" }}>{errors.nombre}</small>}
               </FormGroup>
 
               <FormGroup>
-                <Label htmlFor="documento">DNI / CUIT / CUIL</Label>
-                <Input id="documento" type="text" placeholder="12345678" />
+                <Label>DNI / CUIT</Label>
+                <Input name="documento" />
               </FormGroup>
             </FormGrid>
 
             <FormGroup>
-              <Label htmlFor="domicilio">Domicilio</Label>
-              <Input id="domicilio" type="text" placeholder="Calle, número, barrio" />
+              <Label>Domicilio</Label>
+              <Input name="domicilio" />
+              {errors.domicilio && <small style={{ color: "red" }}>{errors.domicilio}</small>}
             </FormGroup>
 
             <FormGroup>
-              <Label htmlFor="condicion">Condición</Label>
-              <Select id="condicion" onChange={(e) => setCondicion(e.target.value)}>
+              <Label>Condición</Label>
+              <Select onChange={(e) => setCondicion(e.target.value)}>
                 <option value="">Seleccionar</option>
                 <option value="publico">Público general</option>
                 <option value="estudiante">Estudiante</option>
                 <option value="matriculado">Matriculado</option>
                 <option value="director">Director FIRA</option>
               </Select>
+              {errors.condicion && <small style={{ color: "red" }}>{errors.condicion}</small>}
             </FormGroup>
 
+            {/* CAMPOS DINÁMICOS */}
             {condicion === "matriculado" && (
               <FormGroup>
-                <Label htmlFor="matricula">N° de matrícula</Label>
-                <Input id="matricula" type="text" placeholder="Ingresá tu matrícula" />
+                <Label>N° de matrícula</Label>
+                <Input name="matricula" />
+                {errors.matricula && <small style={{ color: "red" }}>{errors.matricula}</small>}
               </FormGroup>
             )}
 
             {condicion === "estudiante" && (
               <FormGroup>
-                <Label htmlFor="certificado">Certificado de alumno regular</Label>
-                <Input id="certificado" type="file" />
+                <Label>Certificado de alumno regular</Label>
+                <Input name="certificado" type="file" />
               </FormGroup>
             )}
 
             {condicion === "director" && (
               <FormGroup>
-                <Label htmlFor="codigo">Código de acceso</Label>
-                <Input id="codigo" type="text" placeholder="Código recibido" />
+                <Label>Código de acceso</Label>
+                <Input name="codigo" />
+                {errors.codigo && <small style={{ color: "red" }}>{errors.codigo}</small>}
               </FormGroup>
             )}
 
-            <FormGroup>
-              <Label htmlFor="facturacion">Datos para facturación (DNI/CUIT)</Label>
-              <Input id="facturacion" type="text" placeholder="DNI o CUIT para factura" />
-            </FormGroup>
-
             <FormGrid>
               <FormGroup>
-                <Label htmlFor="email">Email</Label>
-                <Input id="email" type="email" placeholder="tunombre@ejemplo.com" />
+                <Label>Email</Label>
+                <Input name="email" />
+                {errors.email && <small style={{ color: "red" }}>{errors.email}</small>}
               </FormGroup>
 
               <FormGroup>
-                <Label htmlFor="celular">Celular</Label>
-                <Input id="celular" type="text" placeholder="11 1234 5678" />
+                <Label>Celular</Label>
+                <Input name="celular" />
+                {errors.celular && <small style={{ color: "red" }}>{errors.celular}</small>}
               </FormGroup>
             </FormGrid>
 
             <FormGroup>
-              <Label htmlFor="empresa">Empresa</Label>
-              <Input id="empresa" type="text" placeholder="Nombre de la empresa" />
+              <Label>Empresa</Label>
+              <Input name="empresa" />
             </FormGroup>
 
             <SubmitWrapper>
               <Button type="submit">ENVIAR</Button>
             </SubmitWrapper>
+
+            {/* MENSAJES */}
+            {status === "success" && (
+              <Message success>
+                ✅ Tu inscripción fue enviada correctamente.
+              </Message>
+            )}
+
+            {status === "error" && (
+              <Message>
+                ❌ Ocurrió un error al enviar.
+              </Message>
+            )}
           </Form>
 
           <Cards>
             <Card>
               <h3>Público general</h3>
-              <p>Acceso completo al evento con todas las actividades.</p>
+              <p>Acceso completo al evento.</p>
               <Button onClick={() => window.open("LINK_PAGO")}>COMPRAR</Button>
             </Card>
 
             <Card>
               <h3>Estudiantes</h3>
-              <p>Tarifa con descuento para estudiantes acreditados.</p>
+              <p>Tarifa con descuento.</p>
               <Button onClick={() => window.open("LINK_PAGO")}>COMPRAR</Button>
             </Card>
 
             <Card>
               <h3>Matriculados</h3>
-              <p>Beneficio especial para profesionales matriculados.</p>
+              <p>Beneficio especial.</p>
               <Button onClick={() => window.open("LINK_PAGO")}>COMPRAR</Button>
             </Card>
 
             <Card>
               <h3>Directores FIRA</h3>
-              <p>Acceso sin costo para directores registrados.</p>
+              <p>Acceso sin costo.</p>
             </Card>
           </Cards>
         </Content>

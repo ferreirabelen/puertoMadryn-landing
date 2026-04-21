@@ -180,3 +180,22 @@ export const SubmitWrapper = styled.div`
   justify-content: center;
   margin-top: 16px;
 `;
+
+export const Message = styled.div`
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+
+  background: ${({ success }) =>
+    success ? "rgba(46, 204, 113, 0.1)" : "rgba(231, 76, 60, 0.1)"};
+
+  color: ${({ success }) =>
+    success ? "#2ecc71" : "#e74c3c"};
+
+  border: 1px solid
+    ${({ success }) =>
+      success ? "rgba(46, 204, 113, 0.3)" : "rgba(231, 76, 60, 0.3)"};
+`;

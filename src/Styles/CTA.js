@@ -1,36 +1,66 @@
 import styled from "styled-components";
 
 export const Section = styled.section`
-  padding: 40px 20px;
-  background: #f5f9fc;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 200px;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
 `;
 
-export const Container = styled.div`
-  max-width: 650px;
-  margin: 0 auto;
-  text-align: center;
+/* IZQUIERDA */
+export const Left = styled.div`
+  background: #f5f9fc;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 30px;
+
+`;
+
+/* DERECHA */
+export const Right = styled.div`
+  height: 100%;
+  overflow: hidden;
+`;
+
+
+export const Image = styled.img`
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 `;
 
 export const Text = styled.p`
-  font-size: 20px;
-  margin-bottom: 18px;
-  line-height: 1.6;
+  font-size: 18px;
+  margin-bottom: 12px;
+  line-height: 1.4;
 `;
 
 export const Button = styled.button`
   background: #3f779d;
   border: none;
-  padding: 12px 24px;
+  padding: 10px 18px;
   color: white;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   cursor: pointer;
   border-radius: 8px;
+  width: 200px;
 
   transition: all 0.25s ease;
 
   &:hover {
     background: #064473;
     transform: translateY(-2px);
+  }
+
+  @media (max-width: 768px) {
+    width: 150px;
+    font-size:10px;
   }
 `;

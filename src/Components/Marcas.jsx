@@ -12,10 +12,10 @@ function Marcas() {
                 <Title>ACOMPAÑAN</Title>
 
                 <LogosRow>
-                    <LogoImg src={logo2} alt="logo2" />
-                    <LogoImg src={logo3} alt="logo3" />
-                    <LogoImg src={logo4} alt="logo4" />
-                    <LogoImg src={logo5} alt="logo5" />
+                    <LogoImg src={logo2} alt="camara inmobiliaria Puerto Madryn" />
+                    <LogoImg src={logo3} alt="CAME" />
+                    <LogoImg src={logo4} alt="CILA" />
+                    <LogoImg src={logo5} alt="FIRA" />
                 </LogosRow>
             </Container>
         </Section>

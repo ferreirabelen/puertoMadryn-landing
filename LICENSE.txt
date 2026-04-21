@@ -1,0 +1,7 @@
+Copyright (c) 2026 Belén Ferreira
+
+Todos los derechos reservados.
+Este proyecto fue desarrollado exclusivamente para el cliente en el marco del Congreso Inmobiliario.
+El código fuente y diseño no pueden ser reutilizados, redistribuidos, revendidos ni utilizados total o parcialmente en otros proyectos sin autorización expresa de la desarrolladora.
+La entrega del proyecto no implica la cesión de derechos de propiedad intelectual sobre el código, sino únicamente el uso del sitio web para el fin acordado.
+Cualquier uso indebido podrá ser considerado una violación a los derechos de autor.

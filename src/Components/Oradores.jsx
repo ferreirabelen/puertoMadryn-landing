@@ -1,7 +1,9 @@
 import { Section, Container, Title, MainSpeakers, SpeakerCard, SpeakerImg, Name, Role, SocialLink, GridSpeakers
 } from "../Styles/Oradores";
 import { speakers } from "../data/Speakers";
-import persona1 from "../img/ejemplo.jpg";
+import persona1 from "../img/DamianD.webp";
+import persona2 from "../img/LilianaP.png";
+
 
 const Oradores = () => {
   return (
@@ -14,14 +16,14 @@ const Oradores = () => {
             <SpeakerImg src={persona1} />
             <Name>Damián Di Pace</Name>
             <Role>Crédito hipotecario y nuevo ciclo inmobiliario en Argentina.</Role>
-            <SocialLink target="_black" href="https://www.instagram.com/damiandipace">Instagram</SocialLink>
+            <SocialLink target="_black" href="https://www.instagram.com/damiandipace">@Instagram</SocialLink>
           </SpeakerCard>
 
           <SpeakerCard>
-            <SpeakerImg src={persona1} />
+            <SpeakerImg src={persona2} />
             <Name>Liliana Parodi</Name>
             <Role>Economía silver y nuevas formas de habitar.</Role>
-            <SocialLink target="_black" href="https://www.instagram.com/liliparodiok/">Instagram</SocialLink>
+            <SocialLink target="_black" href="https://www.instagram.com/liliparodiok/">@Instagram</SocialLink>
           </SpeakerCard>
         </MainSpeakers>
 

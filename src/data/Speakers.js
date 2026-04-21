@@ -1,9 +1,9 @@
-import persona3 from "../img/ejemplo.jpg";
-import persona4 from "../img/ejemplo.jpg";
-import persona5 from "../img/ejemplo.jpg";
-import persona6 from "../img/ejemplo.jpg";
-import persona7 from "../img/ejemplo.jpg";
-import persona8 from "../img/ejemplo.jpg";
+import persona3 from "../img/isselK.png";
+import persona4 from "../img/diegoB.jpeg";
+import persona5 from "../img/CarlosS.jpg";
+import persona6 from "../img/gustavoV.jpeg";
+import persona7 from "../img/JulioV.png";
+import persona8 from "../img/MarceloG.jpg";
 
 
 
