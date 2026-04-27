@@ -43,7 +43,7 @@ const Tickets = () => {
   return (
     <Section id="entradas">
       <Container>
-        <Title id="inscripcion">Entradas</Title>
+        <Title id="inscripcion">Acreditaciones</Title>
         <Subtitle>Completá tu inscripción y asegurá tu lugar en el evento.</Subtitle>
 
         <Content>

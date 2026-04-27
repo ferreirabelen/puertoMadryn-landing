@@ -14,9 +14,9 @@ function App() {
     <>
     <Navbar /> 
      <Hero /> 
+     <Tickets/>
      <EventInfo/>
      <Marcas/>
-     <Tickets/>
      <Oradores/>
      <CTA/>
      <Footer/>

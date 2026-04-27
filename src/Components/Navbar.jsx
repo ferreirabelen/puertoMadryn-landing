@@ -26,23 +26,25 @@ function Navbar() {
         <CloseBtn onClick={() => setMenuOpen(false)}>✕</CloseBtn>
 
         <ul>
+
           <LI>
             <HashLink to="#hero" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
               INICIO
             </HashLink>
           </LI>
 
+           <LI>
+            <HashLink to="#entradas" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
+              ACREDITACIONES
+            </HashLink>
+          </LI>
+          
           <LI>
             <HashLink to="#evento" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
               EVENTO
             </HashLink>
           </LI>
 
-          <LI>
-            <HashLink to="#entradas" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
-              ENTRADAS
-            </HashLink>
-          </LI>
 
           <LI>
             <HashLink to="#oradores" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>

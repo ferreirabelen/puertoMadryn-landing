@@ -1,11 +1,11 @@
 import styled from "styled-components";
-import bg from "../img/background.jpg";
+import bg from "../img/opcion.avif";
 
 export const Container = styled.section`
   min-height: 85vh;
   background: linear-gradient(
-      rgba(237, 243, 247, 0.70),
-      rgba(194, 220, 239, 0.7)
+      rgba(209, 223, 232, 0.7),
+      rgba(69, 163, 231, 0.6)
     ),
     url(${bg});
   background-size: cover;
@@ -42,7 +42,7 @@ export const Logo = styled.img`
 `;
 
 export const Title = styled.h1`
-  font-size: 34px;
+  font-size: 38px;
   font-weight: 700;
   line-height: 1.1;
   margin: 8px 0 12px;
@@ -58,7 +58,7 @@ export const Title = styled.h1`
 `;
 
 export const Subtitle = styled.h2`
-  font-size: 16px;
+  font-size: 18px;
   color: #064473;
   margin-bottom: 20px;
   letter-spacing: 0.5px;
@@ -98,7 +98,7 @@ export const InfoItem = styled.div`
 `;
 
 export const Button = styled.button`
-  background: #3f779d;
+  background: #064473;
   border: none;
   padding: 14px 28px;
   color: white;
@@ -111,7 +111,7 @@ export const Button = styled.button`
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
 
   &:hover {
-    background: #064473;
+    background: #3f779d;
     transform: translateY(-2px);
   }
 

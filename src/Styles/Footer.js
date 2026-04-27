@@ -35,18 +35,27 @@ export const TitleSection = styled.div`
 
 export const InfoRow = styled.div`
   display: flex;
-  gap: 10px;
-  align-items: center;
   flex-direction: column;
+  gap: 12px;
+  align-items: center;
 
   @media (min-width: 768px) {
     flex-direction: row;
     justify-content: center;
-    gap: 20px;
+    gap: 30px;
   }
 `;
 
+
 export const ContactItem = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  svg {
+    font-size: 16px;
+  }
+
   a {
     font-size: 15px;
     font-weight: 500;
@@ -57,24 +66,6 @@ export const ContactItem = styled.div`
     a {
       font-size: 16px;
     }
-  }
-`;
-
-export const SocialRow = styled.div`
-  display: flex;
-  gap: 12px;
-`;
-
-export const SocialLink = styled.a`
-  font-size: 14px;
-  font-weight: 600;
-  padding: 6px 10px;
-  border-radius: 6px;
-
-  transition: background 0.2s ease;
-
-  &:hover {
-    background: rgba(255, 255, 255, 0.08);
   }
 `;
 
@@ -105,17 +96,5 @@ export const Rights = styled.p`
 
   @media (min-width: 768px) {
     font-size: 14px;
-  }
-`;
-
-export const NavLinks = styled.div`
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-
-  a {
-    font-size: 14px;
-    font-weight: 500;
   }
 `;

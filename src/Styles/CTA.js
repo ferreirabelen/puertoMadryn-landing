@@ -1,66 +1,53 @@
 import styled from "styled-components";
+import bg from "../img/aerea.jpeg";
 
 export const Section = styled.section`
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  height: 200px;
+  padding: 80px 16px;
 
-  @media (max-width: 768px) {
-    grid-template-columns: 1fr;
-    height: auto;
+  background: linear-gradient(
+      rgba(6, 68, 115, 0.3),
+      rgba(6, 68, 115, 0.8)
+    ),
+    url(${bg});
+
+  background-size: cover;
+  color: white;
+  text-align: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @media (min-width: 768px) {
+    background-attachment: fixed;
+    padding: 60px 16px;
   }
 `;
 
-/* IZQUIERDA */
-export const Left = styled.div`
-  background: #f5f9fc;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 20px 30px;
-
-`;
-
-/* DERECHA */
-export const Right = styled.div`
-  height: 100%;
-  overflow: hidden;
-`;
-
-
-export const Image = styled.img`
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+export const Content = styled.div`
+  max-width: 600px;
 `;
 
 export const Text = styled.p`
-  font-size: 18px;
-  margin-bottom: 12px;
+  font-size: 20px;
+  margin-bottom: 20px;
   line-height: 1.4;
 `;
 
 export const Button = styled.button`
-  background: #3f779d;
+  background: #fff;
   border: none;
-  padding: 10px 18px;
-  color: white;
-  font-size: 13px;
+  padding: 12px 22px;
+  color: #064473;
+  font-size: 14px;
   font-weight: 600;
   cursor: pointer;
   border-radius: 8px;
-  width: 200px;
 
   transition: all 0.25s ease;
 
   &:hover {
-    background: #064473;
+    background: #f5f5f5;
     transform: translateY(-2px);
-  }
-
-  @media (max-width: 768px) {
-    width: 150px;
-    font-size:10px;
   }
 `;

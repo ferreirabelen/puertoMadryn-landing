@@ -1,12 +1,12 @@
 import styled from "styled-components";
-import bg from "../img/fondo.jpg";
+import bg from "../img/ciudad-muelle.jpg";
 
 
 export const Section = styled.section`
   padding: 60px 16px;
 
   background: linear-gradient(
-      rgba(6, 68, 115, 0.75),
+      rgba(6, 68, 115, 0.3),
       rgba(6, 68, 115, 0.8)
     ),
     url(${bg});
