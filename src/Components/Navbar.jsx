@@ -39,13 +39,6 @@ function Navbar() {
             </HashLink>
           </LI>
 
-           <LI>
-            <HashLink to="#entradas" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
-              ACREDITACIONES
-            </HashLink>
-          </LI>
-          
-
           <LI>
             <HashLink to="#oradores" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
               ORADORES
