@@ -54,8 +54,10 @@ const Hero = () => {
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
           onClick={() => {
-            const el = document.getElementById("inscripcion");
-            if (el) el.scrollIntoView({ behavior: "smooth" });
+            window.open(
+              "https://intercongress.ar/Inscripciones_Web/2026/fira/",
+              "_blank"
+            );
           }}>
           INSCRIBIRME
         </Button>

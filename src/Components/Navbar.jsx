@@ -33,18 +33,18 @@ function Navbar() {
             </HashLink>
           </LI>
 
-           <LI>
-            <HashLink to="#entradas" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
-              ACREDITACIONES
-            </HashLink>
-          </LI>
-          
           <LI>
             <HashLink to="#evento" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
               EVENTO
             </HashLink>
           </LI>
 
+           <LI>
+            <HashLink to="#entradas" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>
+              ACREDITACIONES
+            </HashLink>
+          </LI>
+          
 
           <LI>
             <HashLink to="#oradores" scroll={scrollWithOffset} onClick={() => setMenuOpen(false)}>

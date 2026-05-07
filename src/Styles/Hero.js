@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import bg from "../img/opcion.avif";
+import bg from "../img/background.avif";
 
 export const Container = styled.section`
   min-height: 85vh;

@@ -1,12 +1,5 @@
 import {
-  FooterWrapper,
-  TopSection,
-  TitleSection,
-  InfoRow,
-  ContactItem,
-  BottomBar,
-  IMG,
-  Rights
+  FooterWrapper, TopSection, TitleSection, InfoRow, ContactItem, BottomBar, IMG, Rights
 } from "../Styles/Footer";
 
 import { FaPhone, FaEnvelope, FaInstagram } from "react-icons/fa";
