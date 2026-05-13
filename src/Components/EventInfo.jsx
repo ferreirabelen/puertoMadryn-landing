@@ -39,7 +39,7 @@ const EventInfo = () => {
           </Card>
 
           <Card
-            href="../public/paneles-estrategicos.pdf"
+            href="/paneles-estrategicos.pdf"
             download
             aria-label="Paneles estratégicos - descargar PDF"
           >
@@ -47,7 +47,7 @@ const EventInfo = () => {
           </Card>
 
           <Card
-            href="../public/exposicion-comercial.pdf"
+            href="/exposicion-comercial.pdf"
             download
             aria-label="Exposición comercial - descargar PDF"
           >
