@@ -1,5 +1,6 @@
 import React from "react";
-import { Section, Container, Title, Description, Cards, Card, Audience} from "../Styles/EventInfo";
+import { HashLink } from "react-router-hash-link";
+import { Section, Container, Title, Description, Cards, Card, Audience } from "../Styles/EventInfo";
 
 const EventInfo = () => {
   return (
@@ -15,10 +16,43 @@ const EventInfo = () => {
         </Description>
 
         <Cards>
-          <Card>🎤 Conferencias de expertos</Card>
-          <Card>🤝 Networking profesional</Card>
-          <Card>📊 Paneles estratégicos</Card>
-          <Card>🏢 Exposición comercial</Card>
+          <Card
+            as={HashLink}
+            to="#oradores"
+            scroll={(el) => {
+              const yCoordinate = el.getBoundingClientRect().top + window.pageYOffset;
+              const header = document.querySelector("header");
+              const yOffset = header ? -header.offsetHeight - 8 : -80;
+              window.scrollTo({ top: yCoordinate + yOffset, behavior: "smooth" });
+            }}
+            aria-label="Conferencias de expertos - ir a oradores"
+          >
+            🎤 Conferencias de expertos
+          </Card>
+
+          <Card
+            href="https://intercongress.ar/Inscripciones_Web/2026/fira/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            🤝 Networking profesional
+          </Card>
+
+          <Card
+            href="../public/paneles-estrategicos.pdf"
+            download
+            aria-label="Paneles estratégicos - descargar PDF"
+          >
+            📊 Paneles estratégicos
+          </Card>
+
+          <Card
+            href="../public/exposicion-comercial.pdf"
+            download
+            aria-label="Exposición comercial - descargar PDF"
+          >
+            🏢 Exposición comercial
+          </Card>
         </Cards>
 
         <Audience>

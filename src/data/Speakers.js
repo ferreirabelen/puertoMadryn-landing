@@ -11,7 +11,7 @@ export const speakers = [
   {
     name: "Issel Kiperszmid",
     role: "Desarrollo inmobiliario en la Argentina actual",
-    link: "https://www.instagram.com/dypsa_group/",
+    link: "https://www.instagram.com/dypsa_groupp/",
     social: "instagram",
     image: persona3,
   },
@@ -25,8 +25,8 @@ export const speakers = [
   {
     name: "Arq. Carlos Sanabra",
     role: "Planificación urbana y desarrollo del territorio",
-    link: "https://candelariopatagonia.com/2026/04/12/loteos-y-urbanizaciones/",
-    social: "instagram",
+    link: "https://candelariopatagonia.com/",
+    social: "Website",
     image: persona5,
   },
   {

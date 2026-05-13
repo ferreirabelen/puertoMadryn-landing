@@ -65,9 +65,10 @@ export const Cards = styled.div`
   }
 `;
 
-export const Card = styled.div`
-  background: #f5f9fc;
-  padding: 16px;
+export const Card = styled.a`
+  display: inline-block;
+  background: linear-gradient(180deg, #f5f9fc 0%, #eaf4fb 100%);
+  padding: 12px 18px;
   border-radius: 12px;
   color: #064473;
   font-size: 16px;
@@ -75,18 +76,29 @@ export const Card = styled.div`
   width: 100%;
   box-sizing: border-box;
   cursor: pointer;
+  text-decoration: none;
+  border: 1px solid transparent;
+  box-shadow: 0 2px 6px rgba(6,68,115,0.06);
 
-  transition: all 0.25s ease;
+  transition: transform 0.18s ease, background 0.18s ease, color 0.18s ease;
 
-  &:hover {
+  &:hover,
+  &:focus {
     transform: translateY(-3px);
     background: #3f779d;
-    color: white;
+    color: #ffffff;
+    border-color: rgba(255,255,255,0.06);
+  }
+
+  &:focus {
+    outline: 3px solid rgba(63,119,157,0.18);
+    outline-offset: 2px;
   }
 
   @media (min-width: 768px) {
     width: auto ;
     font-size: 16.5px;
+    padding: 14px 20px;
   }
 `;
 
