@@ -15,14 +15,14 @@ const Oradores = () => {
           <SpeakerCard>
             <SpeakerImg src={persona1} />
             <Name>Damián Di Pace</Name>
-            <Role>Crédito hipotecario y nuevo ciclo inmobiliario en Argentina.</Role>
+            <Role>Economía y mercado inmobiliario</Role>
             <SocialLink target="_black" href="https://www.instagram.com/damiandipace">@Instagram</SocialLink>
           </SpeakerCard>
 
           <SpeakerCard>
             <SpeakerImg src={persona2} />
             <Name>Liliana Parodi</Name>
-            <Role>Economía silver y nuevas formas de habitar.</Role>
+            <Role>Economía Silver y nuevas formas de habitar</Role>
             <SocialLink target="_black" href="https://www.instagram.com/liliparodiok/">@Instagram</SocialLink>
           </SpeakerCard>
         </MainSpeakers>
